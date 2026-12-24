@@ -1025,7 +1025,7 @@ const SC={
    ['people','שפ״ח','קיים',1,44,0,470,p=>bld(p,120,108,'#E8E2F2','#7A63A8','<path d="M'+(p-18)+' '+(G-128)+'a18 18 0 1 1 36 0c0 14 -18 22 -18 34c0 -12 -18 -20 -18 -34z" fill="#7A63A8" opacity=".85"/>')+person(p+88,G+6,.4,{t:'#7A63A8',sk:SK[1]})],
    ['people','צח״ש ויחידה קהילתית','קיים',1,60,1,420,p=>'<g class="walk2">'+person(p-36,G+6,.55,{t:'#2B8A83',vest:'#D4A04A'})+person(p+6,G+6,.55,{t:'#2B8A83',vest:'#D4A04A',sk:SK[2]})+person(p+44,G+6,.4,{t:'#C8705C',ty:'k',sk:SK[1]})+'</g>'],
    ['people','מערך התנדבות עירוני','קיים',0,76,0,400,p=>'<g class="walk2">'+person(p-50,G+6,.5,{t:'#D4A04A',sk:SK[0]})+person(p-12,G+6,.5,{t:'#D4A04A',sk:SK[3]})+person(p+26,G+6,.5,{t:'#2F6F9F',sk:SK[2]})+person(p+64,G+6,.4,{t:'#D4A04A',ty:'k',sk:SK[1]})+'</g>'],
-   ['house','מרכזים קהילתיים ברובעים','קיים',1,92,1,470,p=>bld(p,150,100,'#F2E2BE','#D4A04A','<path d="M'+(p-30)+' '+(G-112)+'q30 -26 60 0" fill="none" stroke="#D4A04A" stroke-width="5"/>')+tree(p-110,96)+person(p-70,G+6,.38,{t:'#2F6F9F'})+person(p+84,G+6,.38,{t:'#C8705C'})]
+   ['house','מרכזים קהילתיים בשכונות','קיים',1,92,1,470,p=>bld(p,150,100,'#F2E2BE','#D4A04A','<path d="M'+(p-30)+' '+(G-112)+'q30 -26 60 0" fill="none" stroke="#D4A04A" stroke-width="5"/>')+tree(p-110,96)+person(p-70,G+6,.38,{t:'#2F6F9F'})+person(p+84,G+6,.38,{t:'#C8705C'})]
   ]}};
  Object.keys(SC).forEach(id=>{const c=SC[id],box=$('nb_'+id);if(!box)return;box.classList.add(c.k==='b'?'b':'a');
   let svg='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+bg(id);
